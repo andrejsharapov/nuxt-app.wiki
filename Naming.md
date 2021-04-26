@@ -1,4 +1,6 @@
-# Files and Component
+# Naming
+
+## Files and Component
 
 - Folders - _kebab-case_
 - Files - _kebab-case.format_
@@ -12,4 +14,30 @@ example
 |---- sub-folder-name
 |------ component-name.format
 |---- file-name.format
+```
+
+## Variables
+
+```js
+export default {
+  data: () => ({
+    varName: null,
+  }),
+}
+```
+
+## Import and HTML
+
+```bash
+<template>
+  <history-back />
+</template>
+
+import componentName from 'component-name'
+
+export default {
+  components: {
+    componentName,
+  },
+}
 ```
