@@ -8,5 +8,5 @@ Each new branch must contain one of the following prefixes:
 `page/` - create/upd a new page.  
 `comp/` - create/upd a new component.  
 `fix/` or `upd/` - in any incomprehensible situation.  
-`README` - update for the README.md file only.
+`README` - update for the README.md file only.  
 `next/` - new stage in development.
