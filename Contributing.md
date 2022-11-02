@@ -3,7 +3,7 @@
 
 1. First of all, fork and clone this repository;
 2. Clone your new repository to your system;
-3. Create a new branch:
+3. Create a [new branch](https://github.com/andrejsharapov/nuxt-app/wiki/Branch-naming):
 
    - If adding a new feature:
 
