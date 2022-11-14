@@ -1,4 +1,4 @@
-# Branch naming
+## Branch naming
 
 Each new branch must contain one of the following prefixes:
 
