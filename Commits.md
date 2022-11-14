@@ -5,27 +5,30 @@
 Messages must be matched by the following regex:
 
 ```js
-/^(revert: )?(feat|fix|docs|refactor|perf|test|workflow|build|chore|types|wip|release|deps)(\(.+\))?: .{1,50}/
+/^(revert: )?(build|chore|ci|deps|docs|feat|fix|perf|refactor|release|test|types|wip|workflow|workspace)(\(.+\))?: .{1,50}/
 ```
 
 <details>
   <summary>Explanation</summary>
 
-| Message  | Decryption       |
-| -------- | ---------------- |
-| feat     | feature          |
-| fix      | fix              |
-| docs     | documentation    |
-| refactor | refactoring      |
-| perf     | performance      |
-| test     | testing          |
-| workflow | workflow         |
-| build    | build            |
-| chore    | chore            |
-| types    | types            |
-| wip      | work in progress |
-| release  | release          |
-| deps     | dependencies     |
+| On/Off | Message   | Description                                                   |
+| :----: | --------- | :------------------------------------------------------------ |
+|  [x]   | build     | Changes that affect the build system or external dependencies |
+|  [x]   | chore     | Chore development                                             |
+|  [x]   | ci        | Changes to our CI configuration files and scripts             |
+|  [x]   | deps      | dependencies                                                  |
+|  [x]   | docs      | Documentation only changes                                    |
+|  [x]   | feat      | A new feature                                                 |
+|  [x]   | fix       | A bug fix                                                     |
+|  [x]   | perf      | A code change that improves performance                       |
+|  [x]   | refactor  | A code change that neither fixes a bug nor adds a feature     |
+|  [x]   | release   | Start or prepare for a new release                            |
+|  [x]   | test      | Adding missing tests or correcting existing tests             |
+|  [x]   | types     | types                                                         |
+|  [x]   | wip       | Work in progress                                              |
+|  [x]   | workflow  | Workflow                                                      |
+|  [x]   | workspace | Workspace Changes                                             |
+
 </details>
 
 #### Examples
