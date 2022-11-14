@@ -2,14 +2,18 @@
 
 Each new branch must contain one of the following prefixes:
 
-`config/` - changes or additions related to the configuration and various site settings.  
-`nuxt/` - update or addition related directly to nuxt. For example, adding modules nuxt.  
-`style/` - add, bug fix and update styles.  
-`page/` - create/upd a new page.  
-`comp/` - create/upd a new component.  
-`fix/` or `upd/` - in any incomprehensible situation.  
-`README` - update for the README.md file only.  
-`next/` - new stage in development.
+| Branch      | Description                                                                 |
+| ----------- | :-------------------------------------------------------------------------- |
+| `comp/`     | Edit or create new components                                               |
+| `config/`   | Changes or additions related to the configuration and various site settings |
+| `docs/`     | Documentation only changes                                                  |
+| `feat/`     | A new feature                                                               |
+| `fix/`      | In any incomprehensible situation                                           |
+| `style/`    | Add, bug fix and update styles                                              |
+| `page/`     | Update or create a new page                                                 |
+| `nuxt/`     | Update or addition related directly to `nuxt`, example, adding nuxt modules |
+| `refactor/` | A code change that neither fixes a bug nor adds a feature                   |
+| `test/`     | Adding missing tests or correcting existing tests                           |
 
 ## Fast merge (through DEVELOP branch)
 
