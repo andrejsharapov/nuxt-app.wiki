@@ -5,29 +5,29 @@
 Messages must be matched by the following regex:
 
 ```js
-/^(revert: )?(build|chore|ci|deps|docs|feat|fix|perf|refactor|release|test|types|wip|workflow|workspace)(\(.+\))?: .{1,50}/
+/^(revert: )?(build|chore|ci|deps|docs|feat|fix|perf|refactor|release|test|types|wip|workflow|workspace)(\(.+\))?: .{1,50}/;
 ```
 
 <details>
   <summary>Explanation</summary>
 
-| On/Off | Message   | Description                                                   |
-| :----: | --------- | :------------------------------------------------------------ |
-|  [x]   | build     | Changes that affect the build system or external dependencies |
-|  [x]   | chore     | Chore development                                             |
-|  [x]   | ci        | Changes to our CI configuration files and scripts             |
-|  [x]   | deps      | Dependencies                                                  |
-|  [x]   | docs      | Documentation only changes                                    |
-|  [x]   | feat      | A new feature                                                 |
-|  [x]   | fix       | A bug fix                                                     |
-|  [x]   | perf      | A code change that improves performance                       |
-|  [x]   | refactor  | A code change that neither fixes a bug nor adds a feature     |
-|  [x]   | release   | Start or prepare for a new release                            |
-|  [x]   | test      | Adding missing tests or correcting existing tests             |
-|  [x]   | types     | Types                                                         |
-|  [x]   | wip       | Work in progress                                              |
-|  [x]   | workflow  | Workflow                                                      |
-|  [x]   | workspace | Workspace Changes                                             |
+|          On/Off          | Message   | Description                                                   |
+| :----------------------: | --------- | :------------------------------------------------------------ |
+| <ul><li>- [x] </li></ul> | build     | Changes that affect the build system or external dependencies |
+| <ul><li>- [x] </li></ul> | chore     | Chore development                                             |
+| <ul><li>- [x] </li></ul> | ci        | Changes to our CI configuration files and scripts             |
+| <ul><li>- [x] </li></ul> | deps      | Dependencies                                                  |
+| <ul><li>- [x] </li></ul> | docs      | Documentation only changes                                    |
+| <ul><li>- [x] </li></ul> | feat      | A new feature                                                 |
+| <ul><li>- [x] </li></ul> | fix       | A bug fix                                                     |
+| <ul><li>- [x] </li></ul> | perf      | A code change that improves performance                       |
+| <ul><li>- [x] </li></ul> | refactor  | A code change that neither fixes a bug nor adds a feature     |
+| <ul><li>- [x] </li></ul> | release   | Start or prepare for a new release                            |
+| <ul><li>- [x] </li></ul> | test      | Adding missing tests or correcting existing tests             |
+| <ul><li>- [x] </li></ul> | types     | Types                                                         |
+| <ul><li>- [x] </li></ul> | wip       | Work in progress                                              |
+| <ul><li>- [x] </li></ul> | workflow  | Workflow                                                      |
+| <ul><li>- [x] </li></ul> | workspace | Workspace Changes                                             |
 
 </details>
 
