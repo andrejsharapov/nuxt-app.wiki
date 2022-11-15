@@ -27,7 +27,7 @@ Messages must be matched by the following regex:
 | <ul><li>- [x] </li></ul> | types     | Types                                                         |
 | <ul><li>- [x] </li></ul> | wip       | Work in progress                                              |
 | <ul><li>- [x] </li></ul> | workflow  | Workflow                                                      |
-| <ul><li>- [x] </li></ul> | workspace | Workspace Changes                                             |
+| <ul><li>- [x] </li></ul> | workspace | Workspace changes                                             |
 
 </details>
 
