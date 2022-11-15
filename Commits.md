@@ -14,7 +14,6 @@ Messages must be matched by the following regex:
 |          On/Off          | Message   | Description                                                   |
 | :----------------------: | --------- | :------------------------------------------------------------ |
 | <ul><li>- [x] </li></ul> | build     | Changes that affect the build system or external dependencies |
-| <ul><li>- [x] </li></ul> | chore     | Chore development                                             |
 | <ul><li>- [x] </li></ul> | ci        | Changes to our CI configuration files and scripts             |
 | <ul><li>- [x] </li></ul> | deps      | Dependencies                                                  |
 | <ul><li>- [x] </li></ul> | docs      | Documentation only changes                                    |
